@@ -7,7 +7,7 @@ import Home from "./Pages/Home";
 import Listings from "./Pages/Listings";
 
 import SignupModal from "./components/Forms/SignupModal";
-import LoginModal from "./components/forms/LoginModal";
+import LoginModal from "./components/Forms/LoginModal";
 
 import PropertyDetails from "./components/properties/PropertyDetails";
 import PMDashboard from "./Pages/PMDashboard";
